@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+<style>
+         body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0px;
+            background-color: aqua;
+        }
+        header{
+            text-align: center;
+            background-color: brown;
+            padding: 20px;
+            color: white;
+        }
+
+        header p{
+            color: black;
+        }
+        .main{
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin: 10px;
+            gap: 20px;
+            background-color: white;
+
+        }
+        img{
+            padding: 20px;
+            box-shadow: 10px 10px 7px;
+            border-radius: 30px;
+        }
+        .sectin h2{
+         font-style: italic;
+         font-size: 25px;
+         text-align: center;
+         
+        }
+        button{
+            background-color: chocolate;
+            border: 3px solid ;
+            width: 100px;
+            height: 50px;
+            border-radius: 30px;
+        }
+        .img{
+            background-color: white;
+            border:white;
+            display: grid;
+            grid-template-columns: 1fr;
+            margin: 50px;
+            padding: 50px;
+        }
+        footer{
+            background-color: black;
+            padding: 20px;
+            margin: 0px;
+            text-align: center;
+            color: white;
+
+        }
+        button{
+            cursor: pointer;
+            text-align: center;
+            padding: 10px;
+            border-radius: 30px;
+        }
+        h2{
+        margin: 10px;
+        }
+         body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .menu{
+            font-size: 30px;
+            cursor: pointer;
+        }
+        .close{
+            display: block;
+            cursor: pointer;
+            color: white;
+            text-align: right;
+
+        }
+        .sidebar{
+            width: 200px;
+            height: 100%;
+            position: fixed;
+            background-color: black;
+            top: 0;
+            padding: 30px;
+            left: -200px;
+            transition: 0.5s;
+        }
+        .sidebar a{
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 10px 10px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+        .sidebar a:hover{
+            background-color: blue;
+        }
+            .m-4{
+     text-align: start;
+        }
+
+
+    </style>
+   
+    
+</head>
+<body>
+    <header>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.bundle.min.js"></script>
+ <div class="m-4"><i class="bi bi-list menu" onclick="OpenMenu()"></i></div>
+ <div class="sidebar" id="sidebar"><i class="bi bi-x-lg close" onclick="CloseMenu()"></i>
+    <a href="home.html"><i class="bi bi-house p-2"> Home</i></a>
+    <a href="contact.html"><i class="bi bi-telephone p-2"> Contact</i></a>
+     <a href="menu.html"><i class="bi bi-list p-2">Menu</i></a>
+    <a href="about.html"><i class="bi bi-person p-2"> About</i></a>
+    <a href="services.html"><i class="bi bi-gear p-2"> Service</i></a>
+    <a href="Book.html"><i class="bi bi-book p-2">Booking</i></a>
+ </div>
+
+
+
+      <h1> 👑Royal Restaurant</h1>
+      <h3>Taste the Royal Flavour</h3>
+      <p>Delicious Food.Primium Quality. Great Taste</p>
+ <script>
+    function OpenMenu(){
+        document.getElementById("sidebar").style.left="0"
+    }
+    function CloseMenu(){
+        document.getElementById("sidebar").style.left="-200px"
+    }
+    
+
+ </script>
+    </header>
+    
+    
+    <main>
+        <div class="main">
+            <div class="section">
+                <img src="https://t3.ftcdn.net/jpg/02/78/75/26/360_F_278752600_pNKSRSg0QwLxkCoACqc0CuK8jrsnFyHu.jpg" width="300px",height="300px" alt="">
+                 <h2>Pizza $500</h2>
+                 <button> Add Cart</button>
+      
+            </div>
+            <div class="section">
+                <img src="https://th.bing.com/th/id/OIP.pZQKF7WOYyA5qbHfCCqQAAHaEK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" width="300px",height="400px" alt="">
+                <h2>Burger $300</h2>
+                <button> Add Cart</button>
+            </div>
+
+            <div class="section">
+                <img src="https://images.t2online.in/cdn-cgi/image/width=1200,quality=70/https://cms.t2online.in/api/images/1797483938321.jpg" width="300px",height="300px" alt="">
+            <h2>Noodles $400</h2>
+            <button> Add Cart</button>
+        </div>
+
+        <div class="section">
+            <img src="https://images.pexels.com/photos/1460872/pexels-photo-1460872.jpeg?cs=srgb&dl=pasta-with-green-leaf-and-chili-pepper-1460872.jpg&fm=jpg" width="300px",height="200px" alt="">
+            <h2>Pasta $350</h2>
+            <button> Add Cart</button>
+        </div>
+         <div class="section">
+           <img src="https://tse3.mm.bing.net/th/id/OIP.613ABwd1kMyGJBvesnZK1AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="300px",height="300px" alt="">
+           <h2 class="class">French Fries $280</h2>
+           <button class="button"> Add Cart</button>
+       </div>
+
+       <div class="section">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/057/647/291/small_2x/steamed-momos-with-dipping-sauce-garnished-with-herbs-free-photo.jpg" width="300px",height="300px" alt="">
+        <h2 class="class">Momos $450</h2>
+        <button class="button"> Add Cart</button>
+       </div>
+</main>
+<div class="img">
+    <img src="https://cf-images.assettype.com/newindianexpress/2025-08-30/bl7sod0x/202508303495719.jpg?rect=0%2C0%2C450%2C253&w=1024&auto=format%2Ccompress&fit=max" width="90%" height="90%" alt="">
+    <h2>Choose your favourite foods:🍕🍔🍟🍜</h2>
+</div>
+    <footer>
+    <p>In our restaurant give a good and healthy food.</p>
+</footer>
+
+</body>
+</html>

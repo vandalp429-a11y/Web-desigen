@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial;
+            margin:0px;
+            background-color: aqua
+        }
+        header{
+            text-align: center;
+            background-color: brown;
+            color: pink;
+            padding:20px;
+            color: white;
+        }
+        main{
+display: grid;
+ grid-template-columns: 1fr 1fr;
+ 
+        }
+        .main{
+          text-align: center;  
+           border-radius: 10px;
+            width:300px;
+            height: 150px;
+            border: 2px solid black;
+            margin: 50px;
+            background-color: rgb(238, 200, 124);
+
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        p{
+            color: black;
+        }
+         body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .menu{
+            font-size: 30px;
+            cursor: pointer;
+        }
+        .close{
+            display: block;
+            cursor: pointer;
+            color: white;
+            text-align: right;
+
+        }
+        .sidebar{
+            width: 200px;
+            height: 100%;
+            position: fixed;
+            background-color: black;
+            top: 0;
+            padding: 30px;
+            left: -200px;
+            transition: 0.5s;
+        }
+        .sidebar a{
+            display: block;
+            color: white;
+            text-align: right;
+            padding: 10px 10px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+        .sidebar a:hover{
+            background-color: blue;
+        }
+        .m-4{
+     text-align: start;
+        }
+
+
+    </style>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header>
+    </script>
+ <div class="m-4"><i class="bi bi-list menu" onclick="OpenMenu()"></i></div>
+ <div class="sidebar" id="sidebar"><i class="bi bi-x-lg close" onclick="CloseMenu()"></i>
+    <a href="home.html"><i class="bi bi-house p-2"> Home</i></a>
+    <a href="contact.html"><i class="bi bi-telephone p-2"> Contact</i></a>
+     <a href="menu.html"><i class="bi bi-list p-2">Menu</i></a>
+    <a href="about.html"><i class="bi bi-person p-2"> About</i></a>
+    <a href="services.html"><i class="bi bi-gear p-2"> Service</i></a>
+    <a href="Book.html"><i class="bi bi-book p-2">Booking</i></a>
+ </div>
+    
+ <h1>Contact us</h1>
+ <p>We would love to hear from you! contact us for reservations, <br> orders and enquiries.</p>
+    </header>
+    <script>
+    function OpenMenu(){
+        document.getElementById("sidebar").style.left="0"
+    }
+    function CloseMenu(){
+        document.getElementById("sidebar").style.left="-200px"
+    }
+    </script>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgs2P3A_ZhKVE4NFcZpqNy1aOyTn84FGhi7Y-yTep-9g&s=10" alt="">
+</div>
+   <main>
+    
+    
+<div class="main">
+    <h2>Our Address</h2>
+    <p>Main road, mahalingapur, karnataka</p>
+</div>
+<div class="main">
+    <h2>Phone Number</h2>
+    <p>+91 9876543210</p>
+</div>
+<div class="main">
+    <h2>Email</h2>
+    <p>foodparadise@gmail.com</p>
+</div>
+<div class="main">
+    <h2>Opening Hours</h2>
+    <p>9:00 AM - 10:00 PM</p>
+</div>
+    </main>
+</body>
+</html>

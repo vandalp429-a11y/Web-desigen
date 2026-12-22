@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0px;
+            background-color: aqua;
+        }
+        header{
+          text-align: center;
+          background-color: brown;
+          color: white;
+          padding: 20px;
+
+        }
+        footer{
+          background-color: black;
+          color: white;
+          text-align: center;
+          padding: 10px;
+
+        }
+        
+        body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .menu{
+            font-size: 30px;
+            cursor: pointer;
+        }
+        .close{
+            display: block;
+            cursor: pointer;
+            color: white;
+            text-align: right;
+
+        }
+        .sidebar{
+            width: 200px;
+            height: 100%;
+            position: fixed;
+            background-color: black;
+            top: 0;
+            padding: 30px;
+            left: -200px;
+            transition: 0.5s;
+        }
+        .sidebar a{
+            display: block;
+            color: white;
+            text-align: right;
+            padding: 10px 10px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+        .sidebar a:hover{
+            background-color: blue;
+        }
+        .m-4{
+     text-align: start;
+        }
+
+    
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+  <header>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.bundle.min.js"></script>
+<div class="m-4"><i class="bi bi-list menu" text-align="start"  onclick="OpenMenu()"></i></div>
+ <div class="sidebar" id="sidebar"><i class="bi bi-x-lg close" onclick="CloseMenu()"></i>
+    <a href="home.html"><i class="bi bi-house p-2"> Home</i></a>
+    <a href="contact.html"><i class="bi bi-telephone p-2"> Contact</i></a>
+     <a href="menu.html"><i class="bi bi-list p-2">Menu</i></a>
+    <a href="about.html"><i class="bi bi-person p-2"> About</i></a>
+    <a href="services.html"><i class="bi bi-gear p-2"> Service</i></a>
+    <a href="Book.html"><i class="bi bi-book p-2">Booking</i></a>
+ </div>
+  
+    <h1 class="logo"> 👑Royal Restaurant</h1>
+    
+  </header>
+
+
+ <script>
+    function OpenMenu(){
+        document.getElementById("sidebar").style.left="0"
+    }
+    function CloseMenu(){
+        document.getElementById("sidebar").style.left="-200px"
+    }
+    </script>
+  
+  <section class="about-banner">
+    <h2>Our Story</h2>
+    <p>Crafting memorable dining experiences with locally sourced ingredients and time-honored recipes since 2015.</p>
+  </section>
+
+  
+  <main class="container">
+    <section class="story-grid">
+      <div class="story-text">
+        <h2>From Family Kitchen to Neighborhood Table</h2>
+        <p>What started as a small weekend supper club has grown into a gathering place for food lovers, friends, and families. <br> At Hearth & Spice, we believe great food starts with respect for the ingredients and the people who grow them. </p>
+        <p>Every dish on our menu is made from scratch daily from our slow simmered, <br> broths to our wood fired flatbreads bringing warmth and bold flavors to every plate.</p>
+      </div>
+      
+    </section>
+
+    
+    <section class="values-section">
+      <h3>What We Stand For</h3>
+      <div class="values-grid">
+        <div class="value-card">
+          <h3>Farm-Fresh Sourcing</h3>
+          <p>We partner with regional farmers and artisans to bring peak-season produce and sustainable meats to your table.</p>
+        </div>
+        <div class="value-card">
+          <h3>Handcrafted Daily</h3>
+          <p>No shortcuts. Our sauces, breads, and desserts are prepared fresh in-house every morning.</p>
+        </div>
+        <div class="value-card">
+          <h3>Warm Hospitality</h3>
+          <p>Whether it is your first visit or your fiftieth, we treat every guest like family.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="chef-section">
+      
+      <div class="chef-info">
+        <h3>Chef Aarav Kulkarni</h3>
+        <span>Founder & Executive Chef</span>
+        <p>With over 15 years of culinary experience across bustling kitchens,
+           <br> Chef Aarav blends classic wood-fire techniques with vibrant regional spices. 
+           <br> His philosophy is simple: let honest ingredients shine.</p>
+      </div>
+    </section>
+
+    
+    <section class="cta-section">
+      <a href="menu.html" class="btn">Explore Our Menu</a>
+    </section>
+
+  </main>
+
+ 
+  <footer>
+    <p>&copy: 2026 Hearth & Spice Restaurant. All rights reserved.</p>
+  </footer>
+
+   
+
+</body>
